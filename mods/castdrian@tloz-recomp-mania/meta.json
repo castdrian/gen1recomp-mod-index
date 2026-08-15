@@ -1,0 +1,16 @@
+{
+  "id": "tloz-recomp-mania",
+  "title": "TLoZ: Recomp Mania",
+  "author": "castdrian",
+  "summary": "The Legend of Zelda, sort of?",
+  "version": "0.2.0",
+  "categories": ["GAMEPLAY", "ART", "AUDIO"],
+  "tags": ["zelda", "link", "rupees", "grass", "pots"],
+  "repo": "https://github.com/castdrian/tloz-recomp-mania",
+  "github": "castdrian/tloz-recomp-mania",
+  "automatic_version_check": true,
+  "api": 2,
+  "game_version": ">=0.0.0-0 <2.0.0",
+  "profile": "overhaul",
+  "permissions": ["engine_internals"]
+}
